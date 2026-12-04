@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="2M.ma@SD" tvg-name="2M",2M
 http://185.9.2.18/chid_218/index.m3u8
-#EXTINF:-1 tvg-id="AlMaghribia.ma@SD" tvg-name="Al Maghribia",Al Maghribia
-http://185.9.2.18/chid_205/index.m3u8
 #EXTINF:-1 tvg-id="Arryadia.ma@SD" tvg-name="Arryadia",Arryadia
 http://149.100.11.252:8000/play/a065/index.m3u8
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma@SD" tvg-name="Medi 1 TV Arabic",Medi 1 TV Arabic
@@ -11,8 +9,6 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma@SD" tvg-name="Medi 1 TV Afrique",Medi 1 TV Afrique
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
-#EXTINF:-1 tvg-id="ChadaTV.ma@SD" tvg-name="Chada TV",Chada TV
-https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
 #EXTINF:-1 tvg-id="StoryChannelTV.ma@SD" tvg-name="StoryChannel TV",StoryChannel TV
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 tvg-id="2MMonde.ma@HD" tvg-name="2M Monde",2M Monde
@@ -55,3 +51,5 @@ https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHadath.sa@SD" tvg-name="Al Hadath",Al Hadath
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ChadaTV.ma@SD" tvg-name="Chada TV",Chada TV
+https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
